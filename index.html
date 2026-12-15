@@ -4,9 +4,9 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="Chef Gallery: equipo para cocina profesional. Insertos y tapas con precio, además de chafers, bolsas y empacadoras al vacío, básculas y molinos para cotizar por WhatsApp." />
+<meta name="description" content="Inox Pro: equipo para cocina profesional. Insertos y tapas con precio, además de chafers, bolsas y empacadoras al vacío, básculas y molinos para cotizar por WhatsApp." />
 <link rel="icon" href="data:," />
-<title>Chef Gallery — Equipo para cocina profesional</title>
+<title>Inox Pro — Equipo para cocina profesional</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -929,11 +929,11 @@
   }
   function quoteMessage(p, q){
     if (p.price !== null) {
-      return "Hola Chef Gallery, quiero cotizar: " + p.quoteName + " — " + q +
+      return "Hola Inox Pro, quiero cotizar: " + p.quoteName + " — " + q +
         (q === 1 ? " pieza" : " piezas") + " a " + money(p.price) +
         " c/u. Total estimado: " + money(p.price * q) + ".";
     }
-    return "Hola Chef Gallery, quiero cotizar: " + p.quoteName + " — " + q +
+    return "Hola Inox Pro, quiero cotizar: " + p.quoteName + " — " + q +
       (q === 1 ? " pieza" : " piezas") + ". ¿Me das precio?" +
       (p.out ? " Vi que aparece como agotado; ¿tienen disponibilidad?" : "");
   }
@@ -1010,7 +1010,7 @@
 
   /* ----- Generic WhatsApp links ----- */
   var generic = "https://wa.me/" + WHATSAPP + "?text=" +
-    encodeURIComponent("Hola Chef Gallery, quiero cotizar un producto.");
+    encodeURIComponent("Hola Inox Pro, quiero cotizar un producto.");
   document.getElementById("fab-wa").href = generic;
   document.getElementById("footer-wa").href = generic;
 
